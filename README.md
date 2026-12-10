@@ -9,7 +9,7 @@ A 3D third-person gameplay prototype built in Unity featuring responsive charact
 ### 1. Run Mechanic
 Smooth third-person movement with directional sprint capabilities, driven by Unity's Input System and synced with an Animator Controller.
 
-![Run Mechanic](assets/gifs/run-mechanic.gif)
+![Run Mechanic](Assets/gifs/run-mechanic.gif)
 > **GIF to capture (`run-mechanic.gif`):** Record 3–5 seconds of the character transitioning from idle/walk into a sprint across the environment.
 
 ---
@@ -17,7 +17,7 @@ Smooth third-person movement with directional sprint capabilities, driven by Uni
 ### 2. Roll Mechanic (`Ctrl`)
 Pressing **`Ctrl`** triggers a directional dodge roll, allowing the player to quickly reposition and evade incoming hazards or enemy attacks.
 
-![Roll Mechanic](assets/gifs/roll-mechanic.gif)
+![Roll Mechanic](Assets/gifs/roll-mechanic.gif)
 > **GIF to capture (`roll-mechanic.gif`):** Record 3–5 seconds showing the character pressing `Ctrl` to perform a roll while moving or dodging an obstacle.
 
 ---
@@ -25,7 +25,7 @@ Pressing **`Ctrl`** triggers a directional dodge roll, allowing the player to qu
 ### 3. Energy Spellcasting (`Left Click`)
 Pressing **`Left Click`** launches an energy projectile toward the target direction. Casting consumes energy from the on-screen **Energy Bar** and triggers a **Cooldown** indicator before the spell can be fired again.
 
-![Spell Cast Mechanic](assets/gifs/spell-cast.gif)
+![Spell Cast Mechanic](Assets/gifs/spell-cast.gif)
 > **GIF to capture (`spell-cast.gif`):** Record 4–6 seconds showing a `Left Click` spell cast, clearly capturing the projectile firing, the energy bar depleting, and the cooldown resetting.
 
 ---
@@ -33,7 +33,7 @@ Pressing **`Left Click`** launches an energy projectile toward the target direct
 ### 4. Health & Damage System
 Player health is tracked dynamically and displayed via an on-screen **Health Bar** whenever damage is taken—specifically when colliding with **hazard cubes** or getting hit by the **pill enemy**.
 
-![Health and Damage System](assets/gifs/health-and-damage.gif)
+![Health and Damage System](Assets/gifs/health-and-damage.gif)
 > **GIF to capture (`health-and-damage.gif`):** Record 4–6 seconds showing the player taking damage from walking into a hazard cube and/or being attacked by the pill enemy, highlighting the health bar appearing and updating.
 
 ---
